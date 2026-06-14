@@ -109,6 +109,7 @@ const Footer = () => {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-slate-500 text-sm flex items-center gap-1">
               Made with <Heart className="w-4 h-4 text-red-500 fill-red-500" /> for South India
+              <p> @ developed by Muthuraj P </p>
             </p>
             <p className="text-slate-500 text-sm">
               © 2026 South India Travels. All rights reserved.
