@@ -161,4 +161,4 @@ This project is open source and available for personal and educational use.
 
 **Made with ❤️ for South India** 🇮🇳 
 
-                                                **developed By Muthuraj P**
+                                               --> Developed By muthuraj.p001@gamail.com
