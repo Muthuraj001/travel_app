@@ -159,4 +159,6 @@ This project is open source and available for personal and educational use.
 
 ---
 
-**Made with ❤️ for South India** 🇮🇳
+**Made with ❤️ for South India** 🇮🇳 
+
+**developer By Muthuraj P**
